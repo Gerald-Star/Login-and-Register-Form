@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login/Register Form</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="form-box login">
+
+      <form action="">
+        <h1>Login</h1>
+
+        <div class="input-box">
+          <label for="Email">Email Address</label>
+          <input type="text" name="email" placeholder="email" required>
+          <i class="bx bxs-envelope"></i>
+        </div>
+
+        <div class="input-box">
+          <label for="Password">Password</label>
+          <input type="password" name="password" placeholder="password" required>
+          <i class="bx bxs-lock-alt"></i>
+        </div>
+
+        <div class="forgot-link">
+          <div><input type="checkbox">Remember me </div>
+          <a href="#" class="forgot_password">Forgot password?</a>
+
+        </div>
+
+        <button type="submit" class="btn">Login</button>
+        <p class="social-text">or login with social platforms</p>
+
+        <div class="social-icons">
+          <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+          <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+          <a href="#" class="google"><i class="bx bxl-google"></i></a>
+          <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+
+        </div>
+
+      </form>
+
+    </div>
+
+    <!-- Registration Form -->
+    <div class="form-box register">
+      <form action="">
+        <h1>Registration</h1>
+
+        <div class="input-box">
+          <label for="firstname">First Name</label>
+          <input type="text" name="first_name" placeholder="first_name" required>
+          <i class="bx bxs-user"></i>
+        </div>
+
+        <div class="input-box">
+          <label for="lastname">Last Name</label>
+          <input type="text" name="last_name" placeholder="last_name" required>
+          <i class="bx bxs-user"></i>
+        </div>
+
+
+        <div class="input-box">
+          <label for="username">Username</label>
+          <input type="text" name="username" placeholder="username" required>
+          <i class="bx bxs-user"></i>
+        </div>
+
+
+        <div class="input-box">
+          <label for="email">Email Address</label>
+          <input type="email" name="email" placeholder="email" required>
+          <i class="bx bxs-envelope"></i>
+        </div>
+
+        <div class="input-box">
+          <label for="password">Password</label>
+          <input type="password" name="password" placeholder="password" required>
+          <i class="bx bxs-lock-alt"></i>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+        <p class="social-text">Register with social platforms</p>
+
+        <div class="social-icons">
+          <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+          <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+          <a href="#" class="google"><i class="bx bxl-google"></i></a>
+          <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+        </div>
+
+      </form>
+
+    </div>
+
+
+    <div class="toggle-box">
+      <div class="toggle-panel toggle-left">
+        <h1>Hello, Welcome</h1>
+        <p class="social-text">Don't have an account?</p>
+        <button class="btn register-btn">Register</button>
+
+      </div>
+
+      <div class="toggle-panel toggle-right">
+        <h1>Welcome Back</h1>
+        <p class="social-text">Already have an account?</p>
+        <button class="btn login-btn">Login</button>
+      </div>
+
+    </div>
+
+
+  </div>
+
+  <script src="app.js" defer></script>
+
+</body>
+
+</html>
